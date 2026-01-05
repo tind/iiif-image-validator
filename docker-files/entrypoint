@@ -5,4 +5,4 @@ set -euo pipefail
 export PATH=/opt/venv/bin:"${PATH:-}"
 export PYTHONPATH=/opt/venv/lib/python3.13/site-packages:"${PYTHONPATH:-}":/usr/lib/python3/dist-packages
 
-exec uwsgi --master --processes 1 --wsgi-file iiif-validator.py "$@"
+exec uwsgi --wsgi-file iiif-validator.py "$@"

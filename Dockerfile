@@ -64,4 +64,4 @@ USER appuser
 
 ENTRYPOINT ["/app/docker-files/entrypoint"]
 
-CMD ["--http", ":8000"]
+CMD ["--master", "--processes", "2", "--http", ":8000"]
